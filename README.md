@@ -1,16 +1,23 @@
 ## Hi there 👋
 
-<!--
-**myriamhofer/myriamhofer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Myriam Hofer
 
-Here are some ideas to get you started:
+## About Me
+One or two sentences about your role and research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Project
+
+## Affiliation
+- Institution
+- Research group / lab
+
+## Education
+
+| Degree | University | Year |
+|--------|-----------|------|
+| PhD    | UZH       | 2024 |
+| MSc    | ...       | ...  |
+
+## Links
+- [LinkedIn](https://www.linkedin.com/in/myriam-h-1055b3200/)
+  
